@@ -1,0 +1,12 @@
+[package]
+name = "pinocchio-p-nft"
+version = "0.1.0"
+edition = "2021"
+[lib]
+crate-type = ["cdylib", "lib"]
+[dependencies]
+borsh = { version = "1.5", features = ["derive"] }
+pinocchio = "0.9"
+pinocchio-system = "0.4"
+pinocchio-token = "0.4"
+pinocchio-associated-token-account = "0.4"
